@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libgav1",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "c05bf9be660cf170d7c26bd06bb42b3322180e58",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/codecs/libgav1.git@c05bf9be660cf170d7c26bd06bb42b3322180e58",
+        "Description": "第三方软件libgav1，AV1编解码器实现"
+    }
+]
